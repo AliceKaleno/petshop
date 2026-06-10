@@ -1456,3 +1456,39 @@ html{
 
     color:#6ec1ff;
 }
+
+
+@media(max-width:900px){
+
+    .about-content{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+        gap:30px;
+    }
+
+    .about-image{
+        width:100%;
+        display:flex;
+        justify-content:center;
+    }
+
+    .about-image img{
+        width:85%;
+        max-width:350px;
+        height:auto;
+    }
+
+}
+
+form input,
+form select,
+form textarea{
+    width:100%;
+}
+
+#data,
+#hora{
+    width:100%;
+}
